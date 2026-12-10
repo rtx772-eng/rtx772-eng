@@ -84,4 +84,3 @@ I'm a passionate red teamer and AI security enthusiast based in Morocco. I'm on 
 
 ---
 
-*"The best way to learn is to build. 24 projects in 24 months."*
