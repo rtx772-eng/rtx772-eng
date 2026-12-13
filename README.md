@@ -48,8 +48,6 @@ I'm a passionate red teamer and AI security enthusiast based in Morocco. I'm on 
 | **Fortinet Certified Fundamentals Cybersecurity** | Fortinet | 🛡️ Network Security |
 | **Getting Started in Cybersecurity 3.0** | Fortinet | 🛡️ Fundamentals |
 | **Introduction to the Threat Landscape 3.0** | Fortinet | 🛡️ Threat Intelligence |
-| **Junior Cybersecurity Analyst Career Path** | Cisco | 🌐 Network Defense |
-| **Introduction to Cybersecurity** | Cisco | 🌐 Fundamentals |
 | **Junior Analyst - Blue Team** | Security Blue Team | 🔵 Blue Team Operations |
 | **Certified Blue Team Practitioner (CBTP) - Mock Exam** | SecOps Groups | 🔷 Incident Response |
 | **Certified Social Engineering Defense Practitioner (CSEDP) - Mock Exam** | SecOps Groups | 🔷 Human Layer Security |
